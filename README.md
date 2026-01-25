@@ -24,7 +24,7 @@ Testele sunt organizate în clasa `UserLifecycleTest` din pachetul `com.hapifyme
 
 ## Pipeline CI(Github Actions)
 
-![Pipeline verde - teste trecute cu succes](ss.png)
+![Pipeline verde - teste trecute cu succes](SS.png)
 
 ## Cum rulezi testele local
 
